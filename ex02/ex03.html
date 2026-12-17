@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body{
+            text-align: center;
+            background-color: skyblue
+        }
+
+        h1{
+            font-family: Arial, Helvetica, sans-serif;
+            text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.226);
+            font-size: 2.6em;
+        }
+
+        input{
+            border: 2px solid black;
+            border-radius: 10px;
+            background-color: white;
+            padding: 8px 10px;
+            box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.24);
+            margin-bottom: 20px;
+            margin-right: 10px;
+            margin-left: 10px;
+        }
+
+        input:focus{
+            outline: none;
+            border-color: gray;
+        }
+
+        input#botao{
+            display: block;
+            margin: auto;
+            margin-bottom: 20px;
+        }
+
+        input#botao:hover{
+            background-color: rgb(170, 170, 170);
+        }
+
+        div{
+            border:2px solid black;
+            background-color: rgb(170, 170, 170);
+            width: 20vw;
+            height: 70px;
+            box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.24);
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+
+        }
+    </style>
+    
+    
+    <title>Somando Números</title>
+</head>
+<body>
+    <h1>Somando valores</h1>
+    <input type="number" name="txtn1" id="txtn1" placeholder="Digite um valor : "> +
+    <input type="number" name="txtn2" id="txtn2" placeholder="Digite um valor : ">
+    <input type="button" value="Somar" id="botao" onclick="somar()">
+
+    <div id="res">
+        Resultado
+    </div>
+
+
+    <script>
+        const input_1 = document.querySelector('input#txtn1')
+        const input_2 = document.querySelector('input#txtn2')
+        const resultado = document.querySelector('div#res')
+
+        function somar() {
+
+            const numero_1 = Number(input_1.value)
+            const numero_2 = Number(input_2.value)
+            var soma = numero_1 + numero_2
+
+            resultado.innerHTML = `Resultado = <strong style="margin-left: 7px;">${soma}</strong>`
+        }
+    </script>
+</body>
+</html>
