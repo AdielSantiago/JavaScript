@@ -1,4 +1,4 @@
-@charset "UTF-08";
+@charset "UTF-8";
 
 * {
     margin: 0%;
@@ -23,10 +23,9 @@ header h1 {
 }
 
 main {
-    text-align: center;
     background-color: white;
     width: 60vw;
-    height: 400px;
+    height: 480px;
     margin: auto;
     margin-top: 30px;
     margin-bottom: 346px;
@@ -38,6 +37,55 @@ main {
 section{
     margin-top: 20px;
 }
+
+section form{
+    padding: 10px;
+}
+
+section label{
+   margin-right: 10px;
+}
+
+section input#botao{
+    padding: 3px;
+    margin-top: 20px;
+    display: block;
+}
+
+section input#idata{
+    padding: 3px;
+    border: 2px solid rgb(78, 78, 78);
+    border-radius: 7px;
+}
+
+section input#idata:focus{
+    outline: none;
+}
+
+section input.csexo{
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgb(78, 78, 78);
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+section input.csexo:checked {
+    border-color: rgb(90, 200, 243);
+    box-shadow: inset 0 0 0 4px white, inset 0 0 0 10px rgb(90, 200, 243);
+}
+
+section#img{
+    text-align: center;
+}
+
+section img{
+    margin-top: 34px;
+    width: 200px;
+}
+
 
 
 footer {
