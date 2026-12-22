@@ -2,8 +2,7 @@ function carregar() {
     var msg = document.querySelector('section#msg')
     var img = document.querySelector('img#foto')
     var data = new Date()
-    //var hora = data.getHours()
-    var hora = 6
+    var hora = data.getHours()
     
     msg.innerHTML = `<h2> A hora Atual é ${hora} horas </h2>`
 
