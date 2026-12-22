@@ -24,7 +24,7 @@ header h1 {
 
 main {
     background-color: white;
-    width: 60vw;
+    width: 50vw;
     height: 480px;
     margin: auto;
     margin-top: 30px;
@@ -77,11 +77,15 @@ section input.csexo:checked {
     box-shadow: inset 0 0 0 4px white, inset 0 0 0 10px rgb(90, 200, 243);
 }
 
-section#img{
+div#res{
     text-align: center;
 }
 
-section img{
+div#img{
+    text-align: center;
+}
+
+div img{
     margin-top: 34px;
     width: 200px;
 }
