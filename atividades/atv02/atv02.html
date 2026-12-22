@@ -9,7 +9,7 @@
 
 </head>
 
-<body onload="Verificador_idade()">
+<body">
     <header>
         <h1>Verificador de idade</h1>
     </header>
@@ -26,7 +26,7 @@
                     
                     <label for="isexo1">
                         sexo: 
-                        <input class="csexo" type="radio" name="sexo" id="isexo1" value="masculino" required />
+                        <input class="csexo" type="radio" name="sexo" id="isexo1" value="masculino" required checked />
                         <label for="isexo1">Masculino</label>
                         
                         
@@ -34,18 +34,21 @@
                         <label for="isexo2">Feminino</label>
                     </label>
 
-                    <input id="botao" type="button" value="Verificar">
+                    <input id="botao" type="button" value="Verificar" onclick="Verificador_idade()">
             </form>
 
 
 
         </section>
 
-        <section id="img">
-            <h2>thtrjytjtyjtyujku</h2>
+        <div id="res">
 
-            <img src="" alt="">
-        </section>
+        </div>
+
+        <div id="img">
+
+        </div>
+        
     </main>
 
     <footer>
