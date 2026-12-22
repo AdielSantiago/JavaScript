@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,23 +8,51 @@
     <title>Atividade JS</title>
 
 </head>
-<body>
+
+<body onload="Verificador_idade()">
     <header>
         <h1>Verificador de idade</h1>
     </header>
 
     <main>
         <section id="form">
-        
+
+            <form action="">
+                <label for="idata">Ano de Nascimento: </label>
+                <input type="number" name="data" id="idata"> <br>   
+            </form>
+
+            <form action="">
+                    
+                    <label for="isexo1">
+                        sexo: 
+                        <input class="csexo" type="radio" name="sexo" id="isexo1" value="masculino" required />
+                        <label for="isexo1">Masculino</label>
+                        
+                        
+                        <input class="csexo" type="radio" name="sexo" id="isexo2" value="feminino" required />
+                        <label for="isexo2">Feminino</label>
+                    </label>
+
+                    <input id="botao" type="button" value="Verificar">
+            </form>
+
+
+
         </section>
 
         <section id="img">
-            <h2>.</h2>
+            <h2>thtrjytjtyjtyujku</h2>
+
+            <img src="" alt="">
         </section>
     </main>
 
     <footer>
         <p> &copy; Cursoemvideo</p>
     </footer>
+
+    <script src="js/script.js"></script>
 </body>
+
 </html>
