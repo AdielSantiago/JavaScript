@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,18 +8,33 @@
     <title>Atividade JS</title>
 
 </head>
+
 <body onload="carregar()">
     <header>
-
+        <h1>Vamos contar</h1>
     </header>
 
     <main>
         <section>
-            
+            <form action="#">
+                <label for="num1">Número 1:
+                    <input type="number" name="num" id="num1" required>
+                </label>
+
+                <label for="num2">Número 2:
+                    <input type="number" id="num2" required>
+                </label>
+
+                <label for="passo">Passo:
+                    <input type="number" id="passo" required>
+                </label>
+
+                <input type="button" id="botao" value="Contar" onclick="contar()">
+            </form>
         </section>
 
-        <section >
-            
+        <section id="contagem">
+            <h3>Preparando contagem...</h3>
         </section>
     </main>
 
@@ -28,4 +44,5 @@
 
     <script src="js/script.js"></script>
 </body>
+
 </html>
