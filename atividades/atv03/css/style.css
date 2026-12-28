@@ -23,7 +23,6 @@ header h1 {
 }
 
 main {
-    text-align: center;
     background-color: white;
     width: 60vw;
     height: 400px;
@@ -35,8 +34,33 @@ main {
     box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.236);
 }
 
-section{
+section {
     margin-top: 20px;
+}
+
+section h3,
+h4 {
+    display: inline;
+}
+
+section input {
+    display: block;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 3px;
+    margin-top: 5px;
+    margin-bottom: 30px;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.170);
+}
+
+section input#botao {
+    width: 80px;
+    border-radius: 0;
+    padding: 4px;
+}
+
+section input:focus {
+    outline: none;
 }
 
 
