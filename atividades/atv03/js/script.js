@@ -23,7 +23,7 @@ function contar() {
         passo = 1
     }
 
-    resposta.innerHTML = '<h3>Contagem:</h3> <br>'
+    resposta.innerHTML = '<h3>Contagem:</h3> <br><br>'
 
     if (numero_1 < numero_2) {
         for (let i = numero_1; i <= numero_2; i += passo) {
