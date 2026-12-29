@@ -63,7 +63,7 @@ section input:focus {
     outline: none;
 }
 
-section select{
+section select {
     border: 2px solid black;
     border-radius: 10px;
     padding: 5px;
