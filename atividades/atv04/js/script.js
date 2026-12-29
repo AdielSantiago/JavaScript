@@ -6,7 +6,7 @@ function Tabuada(params) {
         window.alert('Por favor, digite um número!')
         return
     }
-    
+
     let numero = Number(input.value)
     let cont = 1
 
@@ -20,5 +20,4 @@ function Tabuada(params) {
 
         cont += 1
     }
-    
 }
