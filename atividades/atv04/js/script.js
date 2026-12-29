@@ -14,7 +14,7 @@ function Tabuada(params) {
 
     while (cont <= 10) {
         let item = document.createElement('option')
-        item.text = `${numero} x ${cont} = ${numero * cont}`
+        item.textContent = `${numero} x ${cont} = ${numero * cont}`
         item.value = `tab${cont}`
         select.appendChild(item)
 
