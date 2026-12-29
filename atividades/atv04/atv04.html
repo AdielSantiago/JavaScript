@@ -16,18 +16,23 @@
 
     <main>
         <section>
-            
+
             <form action="#">
                 <label for="num1">Número:
                     <input type="number" name="num" id="num1" required>
                 </label>
-                <input type="button" id="botao" value="Gerar tabuada" onclick="contar()">
+                
+                <input type="button" id="botao" value="Gerar tabuada" onclick="Tabuada()">
             </form>
-        
+
         </section>
 
         <section id="tabuada">
-           
+            
+            <select name="tabuadas" id="seltab" size="10">
+                <option value="">Digite um número acima</option>
+            </select>
+        
         </section>
     </main>
 
@@ -36,6 +41,6 @@
     </footer>
 
     <script src="js/script.js"></script>
-</body>
 
+</body>
 </html>
