@@ -2,10 +2,10 @@ function parimpar(n) {
     if(n % 2 == 0) {
         return 'par'
     }
-    else{
+    else {
         return 'impar'
     }
 }
 
-resultado = parimpar(4)
+let resultado = parimpar(4)
 console.log(resultado)
